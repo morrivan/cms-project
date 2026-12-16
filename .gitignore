@@ -1,0 +1,18 @@
+# Compilati
+bin/
+out/
+
+# Dati locali generati a runtime
+app.db
+uploads/
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+
+# macOS
+.DS_Store
